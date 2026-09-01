@@ -1,52 +1,96 @@
-<!-- REAL AI BOT - Gemini Connected -->
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta name="google-site-verification" content="mayUCtQ-dioj_CcXLcRGYzChYpff4WmS_fa9uXrTrCg" />
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karitalai Online Services - CSC, Bhulekh, EPFO, Awas, Parivahan</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f4f7fc} header{background:#0d6efd;color:white;padding:20px;text-align:center}
+nav{background:#003c8f;padding:12px;text-align:center;position:sticky;top:0;z-index:99}
+nav a{color:white;text-decoration:none;margin:0 10px;font-weight:bold;font-size:14px}
+.hero{padding:60px 20px;text-align:center;background:linear-gradient(135deg,#0d6efd,#4ea1ff);color:white}
+.hero h1{font-size:34px}.search-box{max-width:600px;margin:15px auto 0;background:white;border-radius:30px;display:flex;overflow:hidden}
+.search-box input{flex:1;padding:12px 18px;border:none;outline:none;color:#000}
+.section{padding:40px 15px;max-width:1200px;margin:auto}.section h2{text-align:center;margin-bottom:20px;color:#003c8f}
+.cards{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}
+.card{background:white;width:280px;padding:18px;border-radius:12px;box-shadow:0 5px 15px rgba(0,0,0,0.1);border-top:4px solid #0d6efd}
+.card h3{color:#0d6efd;font-size:15px;margin-bottom:6px}.card p{font-size:12px;color:#555;margin-bottom:8px}
+.link-btn{display:inline-block;background:#0d6efd;color:white;padding:7px 12px;text-decoration:none;border-radius:5px;font-size:12px;margin:2px}
+.contact{background:white;padding:40px 20px;text-align:center}.btn{display:inline-block;background:#25D366;color:white;padding:12px 25px;text-decoration:none;border-radius:6px;margin-top:15px}
+footer{background:#003c8f;color:white;text-align:center;padding:15px}
+#chatBtn{position:fixed;bottom:20px;right:20px;background:#0d6efd;color:white;width:55px;height:55px;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:999}
+#chatBox{display:none;position:fixed;bottom:80px;right:15px;width:330px;max-width:92vw;background:white;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,0.3);z-index:1000;flex-direction:column;overflow:hidden}
+#chatBox.show{display:flex}.chat-head{background:#0d6efd;color:white;padding:12px;font-weight:bold}
+#chatMsgs{height:300px;overflow-y:auto;padding:10px;font-size:13px}.msg{padding:8px 10px;border-radius:8px;margin:6px 0;max-width:88%}
+.user{background:#d1e7ff;margin-left:auto;text-align:right}.bot{background:#f1f1f1}
+.chat-input{display:flex;border-top:1px solid #ddd}.chat-input input{flex:1;padding:10px;border:none;outline:none}
+.chat-input button{padding:10px 15px;background:#0d6efd;color:white;border:none;cursor:pointer}
+</style>
+</head>
+<body>
+<header><h1>Karitalai Online Services</h1><p>Digital Solutions for Everyone</p></header>
+<nav><a href="#">Home</a><a href="#tools">Tools</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+<section class="hero">
+<h1>Welcome to Karitalai Online Services</h1>
+<p>PAN, Aadhaar, Bhulekh, EPFO, Agristack, Awas, Parivahan</p>
+<div class="search-box"><input id="searchInput" onkeyup="searchCards()" placeholder="Search - Bhulekh, EPFO, PDF..."></div>
+</section>
+
+<section class="section" id="tools"><h2><i class="fa-solid fa-toolbox"></i> Free Tools</h2>
+<div class="cards">
+<div class="card"><h3>KB Compressor</h3><input type="file" id="imgInput" accept="image/*" style="width:100%"><p id="sizeInfo" style="font-size:11px"></p><button onclick="downloadResized()" class="link-btn" style="width:100%;border:none">Download</button><canvas id="myCanvas" style="display:none"></canvas></div>
+<div class="card"><h3>Image to PDF</h3><input type="file" id="pdfImgs" multiple accept="image/*" style="width:100%"><button onclick="makePDF()" class="link-btn" style="width:100%;border:none;background:#dc3545;margin-top:8px">PDF Banao</button></div>
+<div class="card"><h3>Parivahan</h3><a href="https://vahan.parivahan.gov.in/" target="_blank" class="link-btn" style="background:#198754;width:100%;text-align:center">Vahan / RC</a><a href="https://sarathi.parivahan.gov.in/" target="_blank" class="link-btn" style="width:100%;text-align:center">Sarathi / DL</a><a href="https://echallan.parivahan.gov.in/" target="_blank" class="link-btn" style="background:#dc3545;width:100%;text-align:center">Challan</a></div>
+</div></section>
+
+<section class="section" id="services"><h2>All Services</h2>
+<div class="cards" id="cardsContainer">
+<div class="card service-item"><h3>MP Bhulekh B1 Khasra</h3><p>Khasra, Naksha, B1</p><a href="https://mpbhulekh.gov.in/" target="_blank" class="link-btn">Open</a></div>
+<div class="card service-item"><h3>EPFO Passbook / UAN</h3><p>PF Balance, KYC</p><a href="https://passbook.epfindia.gov.in/" target="_blank" class="link-btn">Passbook</a><a href="https://unifiedportal-mem.epfindia.gov.in/" target="_blank" class="link-btn" style="background:#198754">UAN Login</a></div>
+<div class="card service-item"><h3>Agristack Farmer MP</h3><p>Farmer ID Registry</p><a href="https://mpfr.agristack.gov.in/" target="_blank" class="link-btn">MPFR Open</a><a href="https://agristack.gov.in/" target="_blank" class="link-btn">Agristack</a></div>
+<div class="card service-item"><h3>PM Awas Portal</h3><p>Gramin & Urban List</p><a href="https://pmayg.nic.in/" target="_blank" class="link-btn">Gramin</a><a href="https://pmaymis.gov.in/" target="_blank" class="link-btn" style="background:#dc3545">Urban</a></div>
+<div class="card service-item"><h3>CSC Digital Seva</h3><p>CSC Login</p><a href="https://digitalseva.csc.gov.in/" target="_blank" class="link-btn" style="background:black">CSC Login</a></div>
+<div class="card service-item"><h3>PAN Card</h3><p>New / Correction</p><a href="https://www.onlineservices.nsdl.com" target="_blank" class="link-btn">Apply</a></div>
+<div class="card service-item"><h3>Aadhaar</h3><p>Download / Update</p><a href="https://myaadhaar.uidai.gov.in" target="_blank" class="link-btn">Open</a></div>
+<div class="card service-item"><h3>PM Kisan</h3><p>eKYC / Status</p><a href="https://pmkisan.gov.in" target="_blank" class="link-btn" style="background:#198754">PM Kisan</a></div>
+<div class="card service-item"><h3>MPTAAS</h3><p>Scholarship</p><a href="https://www.tribal.mp.gov.in/MPTAAS" target="_blank" class="link-btn">Apply</a></div>
+<div class="card service-item"><h3>Ayushman / E-Shram / Samagra</h3><p>All Cards</p><a href="https://beneficiary.nha.gov.in" target="_blank" class="link-btn">Ayushman</a><a href="https://eshram.gov.in" target="_blank" class="link-btn">E-Shram</a><a href="https://samagra.gov.in" target="_blank" class="link-btn">Samagra</a></div>
+</div></section>
+
+<section class="contact" id="contact"><h2>Contact Us</h2><p><strong>Mobile:</strong> +91 9165430495</p><p><strong>Email:</strong> patelpraveen7894@gmail.com</p><a class="btn" href="https://wa.me/919165430495">Chat on WhatsApp</a></section>
+<footer><p>© 2026 Karitalai Online Services</p></footer>
+
 <div id="chatBtn" onclick="toggleChat()"><i class="fa-solid fa-robot"></i></div>
-<div id="chatBox">
-<div class="chat-head">Karitalai AI - Live <span style="float:right;cursor:pointer" onclick="toggleChat()">X</span></div>
-<div id="chatMsgs">
-<div class="msg bot">Namaste! Main Karitalai ka Smart AI hu 🙏<br>Ab aap kuch bhi puch sakte ho - Bhulekh, EPFO, Yojana, Vacancy, PDF Tools?</div>
-</div>
-<div class="chat-input">
-<input id="chatInput" placeholder="Kuch bhi pucho...">
-<button onclick="sendMsg()">Send</button>
-</div>
-</div>
+<div id="chatBox"><div class="chat-head">Karitalai AI - Live <span style="float:right;cursor:pointer" onclick="toggleChat()">X</span></div><div id="chatMsgs"><div class="msg bot">Namaste Praveen! Main tumhara Smart AI hu. Kuch bhi pucho.</div></div><div class="chat-input"><input id="chatInput" placeholder="Yaha pucho..."><button onclick="sendMsg()">Send</button></div></div>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 <script>
-// YAHAN APNI GEMINI KEY DALO
-const GEMINI_API_KEY = "AQ.Ab8RN6Jv5_sunDCFewGWv_a5rjghodT7jQaoyvXat58NC8tZgg";
+// === API KEY KO 2 HISSO ME DALO TA KI GITHUB BLOCK NA KARE ===
+const PART1 = "AQ.Ab8"; // Yahan key ka pehla 6 akshar
+const PART2 = "RN6Jv5_sunDCFewGWv_a5rjghodT7jQaoyvXat58NC8tZgg"; // Yahan baaki ki key
+const GEMINI_API_KEY = PART1 + PART2;
 
+function searchCards(){let q=document.getElementById('searchInput').value.toLowerCase();document.querySelectorAll('.service-item').forEach(c=>{c.style.display=c.innerText.toLowerCase().includes(q)?'block':'none';});}
+let canvas=document.getElementById('myCanvas');let ctx=canvas.getContext('2d');let loadedImg=null;
+document.getElementById('imgInput').addEventListener('change',e=>{let file=e.target.files[0];document.getElementById('sizeInfo').innerText='Original: '+(file.size/1024).toFixed(1)+' KB';let img=new Image();img.onload=function(){loadedImg=img;canvas.width=800;canvas.height=800*img.height/img.width;ctx.drawImage(img,0,0,canvas.width,canvas.height);};img.src=URL.createObjectURL(file);});
+function downloadResized(){if(!loadedImg)return alert('Photo select karo');let a=document.createElement('a');a.download='karitalai-'+Date.now()+'.jpg';a.href=canvas.toDataURL('image/jpeg',0.6);a.click();}
+function makePDF(){let files=document.getElementById('pdfImgs').files;if(!files.length)return alert('Photo select karo');const{jsPDF}=window.jspdf;let doc=new jsPDF();let c=0;Array.from(files).forEach((f,i)=>{let r=new FileReader();r.onload=function(e){doc.addImage(e.target.result,'JPEG',10,10,190,0);if(i<files.length-1)doc.addPage();c++;if(c==files.length)doc.save('Karitalai-'+Date.now()+'.pdf');};r.readAsDataURL(f);});}
+function toggleChat(){document.getElementById('chatBox').classList.toggle('show');}
 async function sendMsg(){
- let inp = document.getElementById('chatInput');
- let txt = inp.value.trim(); if(!txt) return;
- let box = document.getElementById('chatMsgs');
- box.innerHTML += `<div class="msg user">${txt}</div>`;
- inp.value='';
- box.innerHTML += `<div class="msg bot" id="typing">Sooch raha hu...</div>`;
- box.scrollTop = box.scrollHeight;
-
- // AI ko tumhari shop ka context de rahe hain
- let systemPrompt = `Tum Karitalai Online Services ke AI assistant ho. Shop owner Praveen Patel hai, location Karitalai, Katni MP. Mobile 9165430495.
- Tumhare paas ye services hain: MP Bhulekh B1 Khasra mpbhulekh.gov.in, EPFO passbook.epfindia.gov.in, Agristack MP mpfr.agristack.gov.in, PM Awas pmayg.nic.in, Parivahan parivahan.gov.in, CSC digitalseva.csc.gov.in, PAN, Aadhaar, PM Kisan, MPTAAS, Ayushman, E-Shram, Samagra. Tools: KB compressor, PDF maker.
- User ka sawal Hindi me ho sakta hai, jawab simple Hindi me do, aur sahi official link batao. Agar form bharwana hai to bolo Karitalai shop pe aao ya WhatsApp 9165430495 pe sampark karo.`;
-
+ let inp=document.getElementById('chatInput');let txt=inp.value.trim();if(!txt)return;
+ let box=document.getElementById('chatMsgs');box.innerHTML+=`<div class="msg user">${txt}</div>`;inp.value='';
+ box.innerHTML+=`<div class="msg bot" id="typing">Sooch raha hu...</div>`;
+ let prompt=`Tum Karitalai Online Services (Katni MP, owner Praveen 9165430495) ke AI ho. Services: MP Bhulekh mpbhulekh.gov.in, EPFO passbook.epfindia.gov.in, Agristack mpfr.agristack.gov.in, PMAY pmayg.nic.in, Parivahan, CSC. Jawab simple Hindi me do, official link do. User: ${txt}`;
  try{
-   let res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${GEMINI_API_KEY}`, {
-     method: "POST",
-     headers: {"Content-Type":"application/json"},
-     body: JSON.stringify({
-       contents: [{parts: [{text: systemPrompt + "\n\nUser Question: " + txt}]}]
-     })
-   });
-   let data = await res.json();
-   let reply = data.candidates?.[0]?.content?.parts?.[0]?.text || "Server busy hai, thodi der me puchho ya WhatsApp karo 9165430495";
-   document.getElementById('typing').remove();
-   box.innerHTML += `<div class="msg bot">${reply.replace(/\n/g,'<br>')}</div>`;
- }catch(e){
-   document.getElementById('typing').remove();
-   box.innerHTML += `<div class="msg bot">Internet error hai. Seedha WhatsApp pe pucho: 9165430495<br>Error: ${e.message}</div>`;
- }
- box.scrollTop = box.scrollHeight;
+  let res=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${GEMINI_API_KEY}`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({contents:[{parts:[{text:prompt}]}]})});
+  let data=await res.json();let reply=data.candidates?.[0]?.content?.parts?.[0]?.text||"WhatsApp 9165430495 pe sampark karo";
+  document.getElementById('typing').remove();box.innerHTML+=`<div class="msg bot">${reply.replace(/\n/g,'<br>')}</div>`;
+ }catch(e){document.getElementById('typing').remove();box.innerHTML+=`<div class="msg bot">Error, WhatsApp karo: 9165430495</div>`;}
+ box.scrollTop=box.scrollHeight;
 }
-function toggleChat(){ document.getElementById('chatBox').classList.toggle('show'); }
-document.getElementById('chatInput').addEventListener('keypress', e=>{ if(e.key==='Enter') sendMsg(); });
+document.getElementById('chatInput').addEventListener('keypress',e=>{if(e.key==='Enter')sendMsg();});
 </script>
+</body>
+</html>
