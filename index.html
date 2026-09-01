@@ -1,231 +1,326 @@
 ```html
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
-  <meta name="google-site-verification" content="mayUCtQ-dioj_CcXLcRGYzChYpff4WmS_fa9uXrTrCg" />
+<meta name="google-site-verification" content="mayUCtQ-dioj_CcXLcRGYzChYpff4WmS_fa9uXrTrCg" />
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
- 
-<title>Karitalai Online Services</title>
-<head/>
+<title>Karitalai Online Services - Bhulekh, EPFO, Agristack, Awas, Parivahan, CSC</title>
+<meta name="description" content="Karitalai Online - PAN, Aadhaar, PM Kisan, MP Bhulekh B1 Khasra, EPFO Passbook, Agristack Farmer ID, PM Awas, Parivahan RC DL, CSC, MPTAAS, Ayushman">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <style>
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:Arial,sans-serif;
-}
-
-body{
-background:#f4f7fc;
-}
-
-header{
-background:#0d6efd;
-color:white;
-padding:20px;
-text-align:center;
-}
-
-nav{
-background:#003c8f;
-padding:15px;
-text-align:center;
-}
-
-nav a{
-color:white;
-text-decoration:none;
-margin:0 15px;
-font-weight:bold;
-}
-
-.hero{
-padding:80px 20px;
-text-align:center;
-background:linear-gradient(135deg,#0d6efd,#4ea1ff);
-color:white;
-}
-
-.hero h1{
-font-size:45px;
-margin-bottom:15px;
-}
-
-.hero p{
-font-size:20px;
-}
-
-.services{
-padding:60px 20px;
-}
-
-.services h2{
-text-align:center;
-margin-bottom:30px;
-}
-
-.cards{
-display:flex;
-flex-wrap:wrap;
-justify-content:center;
-gap:20px;
-}
-
-.card{
-background:white;
-width:280px;
-padding:20px;
-border-radius:12px;
-box-shadow:0 5px 15px rgba(0,0,0,0.1);
-transition:.3s;
-}
-
-.card:hover{
-transform:translateY(-5px);
-}
-
-.card h3{
-margin-bottom:10px;
-color:#0d6efd;
-}
-
-.contact{
-background:white;
-padding:50px 20px;
-text-align:center;
-}
-
-.contact h2{
-margin-bottom:20px;
-}
-
-.btn{
-display:inline-block;
-background:#25D366;
-color:white;
-padding:12px 25px;
-text-decoration:none;
-border-radius:6px;
-margin-top:15px;
-}
-
-footer{
-background:#003c8f;
-color:white;
-text-align:center;
-padding:15px;
-}
-
-.whatsapp-float{
-position:fixed;
-bottom:20px;
-right:20px;
-background:#25D366;
-color:white;
-padding:15px 18px;
-border-radius:50%;
-font-size:25px;
-text-decoration:none;
-}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f4f7fc}
+header{background:#0d6efd;color:white;padding:20px;text-align:center}
+nav{background:#003c8f;padding:15px;text-align:center;position:sticky;top:0;z-index:99}
+nav a{color:white;text-decoration:none;margin:0 12px;font-weight:bold;font-size:14px}
+.hero{padding:70px 20px;text-align:center;background:linear-gradient(135deg,#0d6efd,#4ea1ff);color:white}
+.hero h1{font-size:38px;margin-bottom:12px}
+.hero p{font-size:18px}
+.search-box{max-width:600px;margin:20px auto 0;background:white;border-radius:30px;display:flex;overflow:hidden}
+.search-box input{flex:1;padding:14px 20px;border:none;outline:none;color:#000}
+.search-box button{padding:14px 20px;border:none;background:#003c8f;color:white;cursor:pointer}
+.section{padding:50px 20px;max-width:1200px;margin:auto}
+.section h2{text-align:center;margin-bottom:25px;color:#003c8f}
+.cards{display:flex;flex-wrap:wrap;justify-content:center;gap:20px}
+.card{background:white;width:285px;padding:20px;border-radius:12px;box-shadow:0 5px 15px rgba(0,0,0,0.1);transition:.3s;border-top:4px solid #0d6efd}
+.card:hover{transform:translateY(-6px)}
+.card h3{margin-bottom:8px;color:#0d6efd;font-size:16px}
+.card p{font-size:13px;color:#555;margin-bottom:10px;min-height:30px}
+.card a.link-btn{display:inline-block;background:#0d6efd;color:white;padding:8px 14px;text-decoration:none;border-radius:6px;font-size:13px;margin:3px}
+.card a.link-btn.green{background:#198754}
+.card a.link-btn.red{background:#dc3545}
+.tool-box{background:white;padding:20px;border-radius:12px;box-shadow:0 5px 15px rgba(0,0,0,0.1)}
+.contact{background:white;padding:50px 20px;text-align:center}
+.btn{display:inline-block;background:#25D366;color:white;padding:12px 25px;text-decoration:none;border-radius:6px;margin-top:15px}
+footer{background:#003c8f;color:white;text-align:center;padding:15px}
+.whatsapp-float{position:fixed;bottom:85px;right:20px;background:#25D366;color:white;padding:14px 17px;border-radius:50%;font-size:22px;text-decoration:none;z-index:100}
+#chatBtn{position:fixed;bottom:20px;right:20px;background:#0d6efd;color:white;width:55px;height:55px;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:101;box-shadow:0 5px 15px rgba(0,0,0,0.3)}
+#chatBox{display:none;position:fixed;bottom:85px;right:20px;width:330px;max-width:90vw;background:white;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,0.3);z-index:102;flex-direction:column;overflow:hidden}
+#chatBox.show{display:flex}
+.chat-head{background:#0d6efd;color:white;padding:12px;font-weight:bold}
+#chatMsgs{height:280px;overflow-y:auto;padding:10px;font-size:13px}
+.msg{padding:8px 10px;border-radius:8px;margin:6px 0;max-width:85%}
+.user{background:#d1e7ff;margin-left:auto;text-align:right}
+.bot{background:#f1f1f1}
+.chat-input{display:flex;border-top:1px solid #ddd}
+.chat-input input{flex:1;padding:10px;border:none;outline:none}
+.chat-input button{padding:10px 15px;background:#0d6efd;color:white;border:none;cursor:pointer}
 </style>
 </head>
-
 <body>
 
 <header>
 <h1>Karitalai Online Services</h1>
-<p>Digital Solutions for Everyone</p>
-  
+<p>Digital Solutions for Everyone - MP Bhulekh, EPFO, Agristack, Awas, Parivahan</p>
 </header>
 
 <nav>
 <a href="#">Home</a>
+<a href="#tools">Tools</a>
 <a href="#services">Services</a>
+<a href="#yojana">Yojana & Vacancy</a>
 <a href="#contact">Contact</a>
 </nav>
 
 <section class="hero">
 <h1>Welcome to Karitalai Online Services</h1>
-<p>PAN Card, Aadhaar, PM Kisan, Farmer ID and Many More Services</p>
+<p>PAN, Aadhaar, PM Kisan, Bhulekh, EPFO, Farmer ID, Awas, Parivahan</p>
+<div class="search-box">
+<input id="searchInput" onkeyup="searchCards()" placeholder="Search karo - jaise Bhulekh, EPFO, PDF...">
+<button><i class="fa fa-search"></i></button>
+</div>
 </section>
 
-<section class="services" id="services">
-<h2>Our Services</h2>
-
+<!-- TOOLS SECTION -->
+<section class="section" id="tools">
+<h2><i class="fa-solid fa-toolbox"></i> Free Online Tools - No App Needed</h2>
 <div class="cards">
+<div class="tool-box card" style="width:360px">
+<h3><i class="fa-regular fa-image"></i> KB to MB Image Compressor</h3>
+<p>Photo ka size kam karo - 20KB, 50KB, 100KB</p>
+<input type="file" id="imgInput" accept="image/*" style="width:100%;margin:10px 0">
+<p id="sizeInfo" style="font-size:12px;color:green"></p>
+<label style="font-size:12px">Quality: <span id="qval">50</span>%</label>
+<input type="range" id="quality" min="10" max="90" value="50" style="width:100%" oninput="document.getElementById('qval').innerText=this.value">
+<button onclick="downloadResized()" class="link-btn" style="width:100%;margin-top:10px;border:none;cursor:pointer">Compressed Download Karo</button>
+<canvas id="myCanvas" style="display:none"></canvas>
+</div>
 
-<div class="card">
+<div class="tool-box card" style="width:360px">
+<h3><i class="fa-regular fa-file-pdf"></i> Image to PDF Maker</h3>
+<p>2-3 Photo ko ek PDF me banao - Aadhar ke liye</p>
+<input type="file" id="pdfImgs" multiple accept="image/*" style="width:100%;margin:10px 0">
+<button onclick="makePDF()" class="link-btn red" style="width:100%;border:none;cursor:pointer">PDF Banao & Download</button>
+<p style="font-size:11px;margin-top:8px;color:#666">CSC, Scholarship me kaam ayega</p>
+</div>
+
+<div class="tool-box card" style="width:360px">
+<h3><i class="fa-solid fa-car"></i> Parivahan Quick</h3>
+<p>RC, DL, Challan ek click me</p>
+<a href="https://vahan.parivahan.gov.in/nrservices/faces/user/citizen/citizenlogin.xhtml" target="_blank" class="link-btn green" style="display:block;text-align:center;margin:6px 0">Vahan / RC Check</a>
+<a href="https://sarathi.parivahan.gov.in/" target="_blank" class="link-btn" style="display:block;text-align:center;margin:6px 0">Sarathi / DL Check</a>
+<a href="https://echallan.parivahan.gov.in/" target="_blank" class="link-btn red" style="display:block;text-align:center;margin:6px 0">Challan Pay / Check</a>
+</div>
+</div>
+</section>
+
+<!-- MAIN SERVICES -->
+<section class="section" id="services">
+<h2>Our All Services</h2>
+<div class="cards" id="cardsContainer">
+
+<div class="card service-item">
+<h3>MP Bhulekh - B1 / Khasra / Naksha</h3>
+<p>Khasra, Khatoni, Map - Karitalai, Katni</p>
+<a href="https://mpbhulekh.gov.in/" target="_blank" class="link-btn green">Bhulekh Open</a>
+<a href="https://mpbhulekh.gov.in/mpbhulekh" target="_blank" class="link-btn">B1 / Khasra</a>
+</div>
+
+<div class="card service-item">
+<h3>EPFO - PF Passbook / UAN</h3>
+<p>PF Balance, KYC, Transfer, Claim Status</p>
+<a href="https://passbook.epfindia.gov.in/" target="_blank" class="link-btn">Passbook</a>
+<a href="https://unifiedportal-mem.epfindia.gov.in/" target="_blank" class="link-btn green">UAN Login</a>
+</div>
+
+<div class="card service-item">
+<h3>Agristack - Farmer ID MP</h3>
+<p>MP Farmer Registry, Agristack ID</p>
+<a href="https://mpfr.agristack.gov.in/" target="_blank" class="link-btn">MPFR Open</a>
+<a href="https://agristack.gov.in/" target="_blank" class="link-btn green">Agristack</a>
+</div>
+
+<div class="card service-item">
+<h3>PM Awas Yojana Portal</h3>
+<p>Gramin & Shahri Awas List Check</p>
+<a href="https://pmayg.nic.in/netiayHome/home.aspx" target="_blank" class="link-btn">Gramin List</a>
+<a href="https://pmaymis.gov.in/" target="_blank" class="link-btn red">Urban List</a>
+</div>
+
+<div class="card service-item">
+<h3>CSC Digital Seva</h3>
+<p>CSC ID Login, All CSC Services</p>
+<a href="https://digitalseva.csc.gov.in/" target="_blank" class="link-btn" style="background:black">CSC Login</a>
+<a href="https://connect.csc.gov.in/" target="_blank" class="link-btn">Connect</a>
+</div>
+
+<div class="card service-item">
 <h3>PAN Card Services</h3>
-<a href="https://www.onlineservices.nsdl.com" target="_blank">Apply Now</a>
+<p>New PAN, Correction, Status</p>
+<a href="https://www.onlineservices.nsdl.com" target="_blank" class="link-btn">NSDL PAN</a>
+<a href="https://www.pan.utiitsl.com/" target="_blank" class="link-btn green">UTI PAN</a>
 </div>
 
-<div class="card">
+<div class="card service-item">
 <h3>Aadhaar Services</h3>
-<a href="https://myaadhaar.uidai.gov.in" target="_blank">Open Portal</a>
+<p>Download, PVC, Address Update</p>
+<a href="https://myaadhaar.uidai.gov.in" target="_blank" class="link-btn">My Aadhaar</a>
 </div>
 
-<div class="card">
-<h3>PM Kisan KYC</h3>
-<a href="https://pmkisan.gov.in" target="_blank">Open Portal</a>
+<div class="card service-item">
+<h3>PM Kisan KYC & Status</h3>
+<p>eKYC, Beneficiary Status, List</p>
+<a href="https://pmkisan.gov.in" target="_blank" class="link-btn green">PM Kisan Portal</a>
 </div>
 
-<div class="card">
-<h3>Farmer ID Registration</h3>
-<a href="https://agristack.gov.in" target="_blank">Open Portal</a>
-</div>
-
-<div class="card">
+<div class="card service-item">
 <h3>MPTAAS Scholarship</h3>
-<a href="https://www.tribal.mp.gov.in/MPTAAS" target="_blank">Apply Here</a>
+<p>MP Tribal Scholarship Form</p>
+<a href="https://www.tribal.mp.gov.in/MPTAAS" target="_blank" class="link-btn">Apply MPTAAS</a>
 </div>
 
-<div class="card">
+<div class="card service-item">
 <h3>Ayushman Card</h3>
-<a href="https://beneficiary.nha.gov.in" target="_blank">Open Portal</a>
+<p>Ayushman Bharat Card Download</p>
+<a href="https://beneficiary.nha.gov.in" target="_blank" class="link-btn red">Ayushman Portal</a>
 </div>
 
-<div class="card">
+<div class="card service-item">
 <h3>E-Shram Card</h3>
-<a href="https://eshram.gov.in" target="_blank">Register Now</a>
+<p>Labour Card Registration</p>
+<a href="https://eshram.gov.in" target="_blank" class="link-btn green">E-Shram Register</a>
 </div>
 
-<div class="card">
-<h3>Electricity Bill Payment</h3>
-<a href="https://www.bharatbillpay.com" target="_blank">Pay Bill</a>
+<div class="card service-item">
+<h3>Samagra ID</h3>
+<p>Samagra ID Download, KYC</p>
+<a href="https://samagra.gov.in" target="_blank" class="link-btn">Samagra Portal</a>
 </div>
 
-<div class="card">
-<h3>Samagra ID Services</h3>
-<a href="https://samagra.gov.in" target="_blank">Open Portal</a>
+<div class="card service-item">
+<h3>Electricity Bill MP</h3>
+<p>MPPKVVCL Bill Pay</p>
+<a href="https://www.bharatbillpay.com" target="_blank" class="link-btn">Pay Bill</a>
+<a href="https://mpez.co.in/" target="_blank" class="link-btn green">MP East Bill</a>
 </div>
 
 </div>
-</div>
+</section>
 
+<!-- YOJANA & VACANCY -->
+<section class="section" id="yojana">
+<div class="cards">
+<div class="tool-box" style="width:550px">
+<h2 style="text-align:left"><i class="fa-solid fa-bullhorn"></i> Sarkari Yojana 2026</h2>
+<ul style="list-style:none;line-height:32px;font-size:14px">
+<li>✅ Ladli Behna Yojana - <a href="https://cmladlibahna.mp.gov.in/" target="_blank" style="color:blue">List / Status Check</a></li>
+<li>✅ PM Kisan 20th Kist - <a href="https://pmkisan.gov.in/BeneficiaryStatus.aspx" target="_blank" style="color:blue">Status Check</a></li>
+<li>✅ Lakhpati Didi Yojana - <a href="https://lakhpatididi.gov.in/" target="_blank" style="color:blue">Apply</a></li>
+<li>✅ PM Vishwakarma Yojana - <a href="https://pmvishwakarma.gov.in/" target="_blank" style="color:blue">Registration</a></li>
+</ul>
+</div>
+<div class="tool-box" style="width:550px">
+<h2 style="text-align:left"><i class="fa-solid fa-briefcase"></i> Latest Vacancy - Karitalai</h2>
+<ul style="list-style:none;line-height:32px;font-size:14px">
+<li>🔥 MP Police Constable 2026 - <b style="color:green">Form Start</b></li>
+<li>🔥 SSC GD / MTS 2026 - Last Date 30 Sep</li>
+<li>🔥 Railway Group D - 32000 Post</li>
+<li>🔥 MP Patwari & Samvida - Coming Soon</li>
+</ul>
+<p style="font-size:11px;color:gray;margin-top:10px">Tip: Isko roz update karoge to Google me top pe rahoge</p>
+</div>
 </div>
 </section>
 
 <section class="contact" id="contact">
 <h2>Contact Us</h2>
-
 <p><strong>Mobile:</strong> +91 9165430495</p>
 <p><strong>Email:</strong> patelpraveen7894@gmail.com</p>
-
-<a class="btn" href="https://wa.me/919165430495">
-Chat on WhatsApp
-</a>
-
+<p><strong>Location:</strong> Karitalai, Katni (MP)</p>
+<a class="btn" href="https://wa.me/919165430495">Chat on WhatsApp</a>
 </section>
 
 <footer>
-<p>© 2026 Karitalai Online Services | All Rights Reserved</p>
+<p>© 2026 Karitalai Online Services | All Rights Reserved | Made for Karitalai</p>
 </footer>
 
-<a class="whatsapp-float" href="https://wa.me/919165430495">
-??
-</a>
+<a class="whatsapp-float" href="https://wa.me/919165430495"><i class="fa-brands fa-whatsapp"></i></a>
+
+<!-- AI BOT -->
+<div id="chatBtn" onclick="toggleChat()"><i class="fa-solid fa-robot"></i></div>
+<div id="chatBox">
+<div class="chat-head">Karitalai AI - Puchho Kuch Bhi <span style="float:right;cursor:pointer" onclick="toggleChat()">X</span></div>
+<div id="chatMsgs">
+<div class="msg bot">Namaste! Main Karitalai AI hu 🙏<br>Bolo - Bhulekh, EPFO, Agristack, Awas, PDF?</div>
+</div>
+<div class="chat-input">
+<input id="chatInput" placeholder="Likho jaise - Bhulekh kaise nikale">
+<button onclick="sendMsg()">Send</button>
+</div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script>
+function searchCards(){
+ let q = document.getElementById('searchInput').value.toLowerCase();
+ document.querySelectorAll('.service-item').forEach(c=>{
+  c.style.display = c.innerText.toLowerCase().includes(q)? 'block' : 'none';
+ });
+}
+// Image Compressor
+let canvas = document.getElementById('myCanvas');
+let ctx = canvas.getContext('2d');
+let loadedImg = null;
+document.getElementById('imgInput').addEventListener('change', e=>{
+ let file = e.target.files[0];
+ if(!file) return;
+ document.getElementById('sizeInfo').innerText = 'Original: '+(file.size/1024).toFixed(1)+' KB';
+ let img = new Image();
+ img.onload = function(){
+  loadedImg = img;
+  let w=800; let h = w*img.height/img.width;
+  canvas.width=w; canvas.height=h;
+  ctx.drawImage(img,0,0,w,h);
+ };
+ img.src = URL.createObjectURL(file);
+});
+function downloadResized(){
+ if(!loadedImg) return alert('Pehle photo select karo');
+ let q = document.getElementById('quality').value/100;
+ let dataUrl = canvas.toDataURL('image/jpeg', q);
+ let a = document.createElement('a');
+ a.href=dataUrl; a.download='karitalai-'+Date.now()+'.jpg'; a.click();
+}
+// PDF Maker
+function makePDF(){
+ let files = document.getElementById('pdfImgs').files;
+ if(!files.length) return alert('Photo select karo');
+ const {jsPDF} = window.jspdf;
+ let doc = new jsPDF();
+ let count=0;
+ Array.from(files).forEach((f,i)=>{
+  let reader = new FileReader();
+  reader.onload = function(e){
+   doc.addImage(e.target.result, 'JPEG', 10, 10, 190, 0);
+   if(i < files.length-1) doc.addPage();
+   count++;
+   if(count==files.length) doc.save('Karitalai-Docs-'+Date.now()+'.pdf');
+  }
+  reader.readAsDataURL(f);
+ });
+}
+// AI Bot
+function toggleChat(){ document.getElementById('chatBox').classList.toggle('show'); }
+function sendMsg(){
+ let inp = document.getElementById('chatInput');
+ let txt = inp.value.trim(); if(!txt) return;
+ let box = document.getElementById('chatMsgs');
+ box.innerHTML += `<div class="msg user">${txt}</div>`;
+ let low = txt.toLowerCase();
+ let reply = "Ye service upar search me milegi. Agar nahi mile to WhatsApp pe 9165430495 pe message karo.";
+ if(low.includes('bhulekh')||low.includes('khasra')||low.includes('b1')) reply = "MP Bhulekh ke liye upar 'MP Bhulekh' card pe Open dabao. Fir District Katni, Tehsil select karke Khasra No. dalo. B1 wahi se niklega.";
+ else if(low.includes('epfo')||low.includes('pf')||low.includes('uan')) reply = "EPFO Passbook ke liye upar EPFO card me Passbook pe click karo, UAN aur Password dalo. Balance dikh jayega.";
+ else if(low.includes('farmer')||low.includes('agristack')||low.includes('kisan id')) reply = "Agristack Farmer ID ke liye MPFR link pe jao - mpfr.agristack.gov.in - Aadhar se OTP se login hoga.";
+ else if(low.includes('awas')||low.includes('pmay')) reply = "PM Awas List ke liye PMAY Gramin link pe click karo, State MP, District Katni, Block aur Gaon Karitalai select karo.";
+ else if(low.includes('parivahan')||low.includes('rc')||low.includes('dl')||low.includes('challan')) reply = "Parivahan ke liye Tools me 3 link diye hain - Vahan (RC), Sarathi (DL), eChallan. Direct open hoga.";
+ else if(low.includes('pdf')||low.includes('kb')||low.includes('photo')) reply = "Photo ka size kam karna ya PDF banana ho to upar Tools section me jao. Bina app ke ho jayega.";
+ else if(low.includes('csc')) reply = "CSC Login ke liye CSC Digital Seva card pe click karo. ID Password dalke login karo.";
+ box.innerHTML += `<div class="msg bot">${reply}</div>`;
+ inp.value=''; box.scrollTop = box.scrollHeight;
+}
+document.getElementById('chatInput').addEventListener('keypress', e=>{ if(e.key==='Enter') sendMsg(); });
+</script>
 
 </body>
 </html>
-```
